@@ -19,7 +19,7 @@ This skill finds lines to remove. Correctness bugs, security holes and performan
 
 Unneeded lines hide in large commits: a commit that adds a feature also brings in code nobody asked for. A small commit with one stated purpose, such as a rename, a test-title edit or a quality pass, is a deliberate choice.
 
-- On a PR or branch, read the commits first: `git log --stat --reverse <base>..<head>`. Find the commit behind each hunk with `git blame <base>..<head> -- <file>`.
+- On a PR or branch, read the commits first: `git log --stat --reverse "<base>..<head>"`. Find the commit behind each hunk with `git blame "<base>..<head>" -- "<file>"`.
 - Review the largest commits first. Most findings come from them.
 - Don't flag a change that came in on its own commit when that commit's message names the change. This holds even when it looks like churn.
 - Exception: if a later commit undid that purpose (for example it restored a function the earlier commit removed), the leftover lines are fair game. Name both commits.
